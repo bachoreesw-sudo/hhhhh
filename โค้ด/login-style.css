@@ -1,0 +1,84 @@
+/* CSS สำหรับหน้า login.html */
+body {
+    margin: 0; padding: 0; font-family: 'Arial', sans-serif; background-color: #e6b3e6;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh;
+}
+.login-container { 
+    width: 300px; background-color: #000; padding: 20px; border-radius: 5px; 
+    display: flex; flex-direction: column; align-items: center; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+}
+.header-logo { text-align: center; margin-bottom: 20px; }
+.logo-img { width: 100%; max-width: 250px; height: auto; }
+.login-box { width: 100%; }
+
+/* ส่วนของ Input/Icon เดิมถูกลบออกไปแล้ว */
+.input-group, .search-icon { display: none; }
+
+
+.select-label-text {
+    color: #fff; 
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.player-list {
+    width: 100%;
+    /* ทำให้ปุ่มเรียงกันสวยงาม */
+    display: flex; 
+    flex-direction: column;
+    gap: 8px; /* ระยะห่างระหว่างปุ่ม */
+    max-height: 300px; /* กำหนดความสูงสูงสุด */
+    overflow-y: auto; /* เปิดใช้งาน scroll หากมีผู้เล่นจำนวนมาก */
+    padding-right: 5px; /* เผื่อพื้นที่ scrollbar */
+}
+
+.player-button {
+    width: 100%;
+    padding: 12px 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+    border: 2px solid #ff9900;
+    border-radius: 5px;
+    transition: background-color 0.2s, transform 0.1s;
+    text-align: center;
+}
+
+/* สไตล์พื้นฐานของปุ่มผู้เล่น: นักกีฬา/สมาชิก */
+.role-player {
+    background-color: #ffffff; 
+}
+/* สไตล์สำหรับผู้เปิดระบบ */
+.role-operator {
+    background-color: #ffcc00; 
+    border-color: #e69900;
+}
+
+.player-button:hover {
+    background-color: #e0e0e0; 
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.role-operator:hover {
+    background-color: #ffeb3b; 
+}
+
+/* Back Button */
+.back-button {
+    text-decoration: none; display: flex; justify-content: center; align-items: center; margin-top: 30px;
+    padding: 10px 30px; background-color: #ffcc00; color: #000; font-size: 1.3em; font-weight: bold;
+    border: 3px solid #ff9900; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); transition: background-color 0.3s;
+}
+.back-button:hover { background-color: #ffeb3b; }
+
+/* Error Message */
+.error-message { 
+    color: #ff3333; background-color: #fff; padding: 8px; 
+    border-radius: 4px; text-align: center; font-weight: bold; 
+    margin-bottom: 10px; display: none; 
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATT Archery Club - ผู้เปิดระบบ</title>
+    <link rel="stylesheet" href="operator-style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="title-box">
+            <h1>ผู้เปิดระบบ</h1>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="date-display">วันที่ <span id="currentDate"></span></div>
+        <div class="label-time">ระยะเวลาการเปิด</div>
+
+        <div class="time-input-container">
+            <input type="time" id="openingTime" step="1" value="00:00:00" class="time-input-field">
+        </div>
+        
+        <div class="button-group">
+            <a href="index.html" class="back-button">ย้อนกลับ</a>
+            <button id="saveButton" class="save-button">บันทึก</button>
+        </div>
+    </main>
+
+    <script src="operator-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATT Archery Club - ผู้ชนะและอันดับ</title>
+    <link rel="stylesheet" href="ranking-style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <h1>ผู้ชนะ</h1>
+    </header>
+
+    <main class="ranking-container">
+        <div class="ranking-chart">
+            <div class="rank-bar bar-5 blue-bar" data-rank="5"><div class="rank-name">ชื่อ</div><div class="rank-number">5</div></div>
+            <div class="rank-bar bar-3 red-bar" data-rank="3"><div class="rank-name">ชื่อ</div><div class="rank-number">3</div></div>
+            <div class="rank-bar bar-1 yellow-bar" data-rank="1"><div class="rank-name">ชื่อ</div><div class="rank-number">1</div></div>
+            <div class="rank-bar bar-2 orange-bar" data-rank="2"><div class="rank-name">ชื่อ</div><div class="rank-number">2</div></div>
+            <div class="rank-bar bar-4 green-bar" data-rank="4"><div class="rank-name">ชื่อ</div><div class="rank-number">4</div></div>
+        </div>
+
+        <button id="backButton" class="action-button yellow-button">กลับ</button>
+    </main>
+
+    <script>
+        document.getElementById('backButton').addEventListener('click', () => {
+            alert('ระบบทำการบันทึกคะแนนวันนี้ และกลับสู่หน้าหลัก');
+            window.location.href = 'index.html'; 
+        });
+    </script>
+</body>
+</html>

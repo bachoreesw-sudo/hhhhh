@@ -1,0 +1,31 @@
+/* CSS สำหรับหน้า user-dashboard.html */
+body { margin: 0; padding: 0; font-family: 'Arial', sans-serif; background-color: #e6b3e6; display: flex; flex-direction: column; align-items: flex-start; min-height: 100vh; }
+.top-bar { position: absolute; top: 0; left: 0; }
+.title-box { background-color: #66cc33; padding: 10px 20px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); transform: skewX(-15deg); border-radius: 0 0 5px 0; }
+.title-box h1 { margin: 0; color: #fff; font-size: 1.5em; font-weight: bold; transform: skewX(15deg); }
+
+.main-content { flex-grow: 1; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-top: 100px; }
+.selection-section { width: 80%; max-width: 600px; margin-bottom: 50px; text-align: center; }
+.selection-label { font-size: 1.5em; font-weight: normal; color: #000; margin-bottom: 20px; }
+
+.button-grid { display: flex; justify-content: center; gap: 20px; width: 100%; }
+.distance-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.set-grid { max-width: 300px; margin: 0 auto; grid-template-columns: repeat(2, 1fr); gap: 50px; }
+
+.select-button {
+    background-color: #3399cc; color: white; font-size: 1.3em; font-weight: bold; padding: 15px 10px;
+    border: 3px solid #006699; border-radius: 5px; cursor: pointer; transition: background-color 0.2s; flex: 1;
+}
+.select-button:hover { background-color: #4dc3ff; }
+.select-button.selected { background-color: #004d66; border-color: #00334d; box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5); }
+
+.back-button {
+    text-decoration: none; display: flex; justify-content: center; align-items: center; margin-top: 30px;
+    padding: 10px 30px; background-color: #ffcc00; color: #000; font-size: 1.3em; font-weight: bold;
+    border: 3px solid #ff9900; border-radius: 5px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); transition: background-color 0.3s;
+}
+
+@media (max-width: 600px) {
+    .distance-grid { grid-template-columns: repeat(2, 1fr); }
+    .select-button { font-size: 1em; padding: 10px 5px; }
+}
